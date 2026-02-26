@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add to Cart — The Game</title>
+
+  <!-- Game stylesheet -->
+  <link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+
+
+<div class="amz-header">
+  <a href="index.html" style="text-decoration:none; display:flex; align-items:center;">
+    <div class="amz-logo">amazon<span>.</span></div>
+  </a>
+  <div class="amz-search">
+    <select><option>All</option><option>Electronics</option><option>Clothing</option><option>Home & Kitchen</option></select>
+    <input type="text" id="searchInput" value="water bottle">
+    <button>🔍</button>
+  </div>
+  <div class="amz-nav">
+    <span>Hello, Sign in<br><strong>Account & Lists</strong></span>
+    <span>Returns<br><strong>& Orders</strong></span>
+    <span style="font-size:20px">🛒 <strong style="font-size:13px">Cart</strong></span>
+  </div>
+</div>
+<div class="amz-subnav">
+  <span>☰ All</span><span>Today's Deals</span><span>Customer Service</span>
+  <span>Registry</span><span>Gift Cards</span><span>Sell</span><span>Prime</span><span>Buy Again</span>
+</div>
+<div class="progress-wrap" id="progressWrap" style="display:none;"><div class="progress-bar" id="progressBar" style="width:0%"></div></div>
+
+<div style="background:#FFF8F0;border-bottom:1px solid #FFE0A0;padding:6px 20px;font-family:Arial,sans-serif;font-size:12px;color:#666;display:flex;align-items:center;gap:8px;">
+  <a href="index.html" style="color:#C45500;text-decoration:none;font-weight:bold;">← Back to Investigation</a>
+  <span>|</span>
+  <span>Rigged Results — Interactive Challenge</span>
+</div>
+
+<!-- START MODAL -->
+<div class="start-overlay" id="startOverlay">
+  <div class="start-box">
+    <div class="start-header">
+      <h1>Can You Spot What Amazon Doesn't Want You to See?</h1>
+      <p class="start-subtitle">A 5-round interactive challenge</p>
+    </div>
+    <div class="start-body">
+      <div class="start-section">
+        <h3>How It Works</h3>
+        <p>You'll see 4 Amazon search results. Pick which product you'd actually buy — the one that looks best to you.</p>
+        <p style="margin-top:12px;">But here's the catch: every choice reveals how Amazon's system is designed to serve its own interests, not yours.</p>
+      </div>
+      <div class="start-section">
+        <h3>What to Watch For</h3>
+        <ul style="margin-left:20px;line-height:1.8;">
+          <li><strong>Amazon's Choice badges</strong> — Who really gets them?</li>
+          <li><strong>Sponsored listings</strong> — What does that actually mean?</li>
+          <li><strong>Small seller placement</strong> — Why are they buried?</li>
+          <li><strong>Price & reviews</strong> — Are they what they seem?</li>
+        </ul>
+      </div>
+      <div class="start-section">
+        <h3>The Challenge</h3>
+        <p style="font-weight:bold;color:#C45500;">Difficulty increases each round. By Round 5, even careful shoppers get caught.</p>
+      </div>
+    </div>
+    <div class="start-footer">
+      <button class="btn-start" onclick="startGame()">▶ Begin Investigation</button>
+      <p style="font-size:12px;color:#666;margin-top:16px;">Takes ~3 minutes. Results are instantly revealed after each round.</p>
+    </div>
+  </div>
+</div>
+
+<div class="difficulty-strip" id="difficultyStrip" style="display:none;"></div>
+<div class="game-banner" id="gameBanner" style="display:none;"></div>
+<div class="results-header" id="resultsHeader" style="display:none;"></div>
+
+<div class="results-layout" id="resultsLayout" style="display:none;">
+  <div class="sidebar">
+    <div class="sidebar-section">
+      <h4>Department</h4>
+      <ul id="sidebarDept"><li class="active">All Results</li></ul>
+    </div>
+    <div class="sidebar-section">
+      <h4>Avg. Customer Review</h4>
+      <ul><li>⭐⭐⭐⭐ & Up</li><li>⭐⭐⭐ & Up</li></ul>
+    </div>
+    <div class="sidebar-section">
+      <h4>Price</h4>
+      <ul><li>Under $25</li><li>$25 – $50</li><li>$50 – $100</li><li>$100 & Above</li></ul>
+    </div>
+    <div class="sidebar-section" id="sidebarBrands">
+      <h4>Brand</h4>
+      <ul></ul>
+    </div>
+  </div>
+  <div class="products-area">
+    <div class="sort-bar">
+      Sort by: <select><option>Featured</option><option>Price: Low to High</option><option>Price: High to Low</option><option>Avg. Customer Review</option></select>
+      &nbsp; <span id="resultCount" style="color:#888"></span>
+    </div>
+    <div class="product-grid" id="productGrid"></div>
+  </div>
+</div>
+
+<!-- REVEAL -->
+<div class="reveal-overlay" id="revealOverlay">
+  <div class="reveal-box">
+    <div class="reveal-header">
+      <div class="reveal-verdict" id="revealVerdict"></div>
+      <div class="reveal-sub" id="revealSub"></div>
+    </div>
+    <div class="reveal-body">
+      <div class="chosen-box" id="chosenBox"></div>
+      <div id="trapTag"></div>
+      <div id="diffCallout"></div>
+      <div class="truth-list" id="truthList"></div>
+      <div class="stats-box" id="statsBox"></div>
+    </div>
+    <div class="reveal-footer">
+      <button class="btn-back" onclick="closeReveal()">← Rethink</button>
+      <button class="btn-next" id="nextBtn" onclick="nextRound()">Next Round →</button>
+    </div>
+  </div>
+</div>
+
+<!-- FINAL -->
+<div class="final-screen" id="finalScreen">
+  <div class="final-box">
+    <div class="score-ring" id="scoreRing"></div>
+    <div class="final-title" id="finalTitle"></div>
+    <div class="final-desc" id="finalDesc"></div>
+    <div class="final-breakdown" id="finalBreakdown"></div>
+    <button class="btn-restart" onclick="restartGame()">▶ Play Again</button>
+    <button class="btn-share" onclick="shareResult()">📤 Share Your Score</button>
+    <a href="index.html" style="display:block;text-align:center;margin-top:12px;font-family:Arial,sans-serif;font-size:13px;color:#666;text-decoration:none;">← Back to the full investigation</a>
+  </div>
+</div>
+
+<!-- Game logic (includes all round data + SVG illustrations) -->
+<script src="js/game.js"></script>
+</body>
+</html>

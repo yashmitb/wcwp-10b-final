@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Annotated Page — Add to Cart</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<!-- ANNOTATED PAGE SECTION -->
+<section class="annotated-section" id="annotated">
+  <div class="section">
+    <div class="annotated-header reveal">
+      <div class="section-label">Decoded</div>
+      <h2>What you're actually looking at</h2>
+      <p>Hover the red dots to reveal what each element of Amazon's results page is really doing — and who it's actually serving.</p>
+    </div>
+
+    <div class="annotated-page reveal" style="transition-delay:0.15s">
+      <div class="ann-header">
+        <div class="ann-logo">amazon<span>.</span></div>
+        <div class="ann-sf">
+          <input type="text" value="water bottle" readonly>
+          <button>🔍</button>
+        </div>
+      </div>
+      <div class="ann-subnav"><span>☰ All</span><span>Today's Deals</span><span>Prime</span><span>Customer Service</span></div>
+      <div class="ann-body">
+        <!-- RESULT COUNT HOTSPOT -->
+        <div class="ann-results-label">
+          1–16 of <strong>over 40,000 results</strong> for <strong>"water bottle"</strong>
+          <span class="hotspot tb" style="display:inline-block;position:relative;margin-left:4px">
+            <div class="hdot">1</div>
+            <div class="htip"><span class="tip-cat">The Filter</span>40,000+ products exist. Amazon decides which 16 you see first. That editorial decision is not neutral.</div>
+          </span>
+        </div>
+
+        <div class="ann-grid">
+          <!-- CARD 1: Amazon Basics -->
+          <div class="ann-card">
+            <span class="hotspot tr" style="top:8px;left:8px">
+              <div class="hdot">2</div>
+              <div class="htip"><span class="tip-cat">Amazon's Choice</span>This badge sounds like an independent recommendation. Amazon algorithmically assigns it — often to Amazon's own products.</div>
+            </span>
+            <div class="ann-cbadge ac" style="margin-top:22px">Amazon's Choice</div>
+            <div class="ann-card-img">🫙</div>
+            <span class="hotspot tr" style="top:118px;left:8px">
+              <div class="hdot">3</div>
+              <div class="htip"><span class="tip-cat">Platform Conflict</span>Amazon Basics is Amazon's own brand. Amazon controls who ranks — and also competes in the ranking. No other seller gets this advantage.</div>
+            </span>
+            <div class="ann-brand">Amazon Basics</div>
+            <div class="ann-title">Amazon Basics 32oz Insulated Stainless Steel Water Bottle</div>
+            <div><span class="ann-stars">★★★★☆</span>
+              <span class="hotspot tr" style="display:inline-block;position:relative;margin-left:2px">
+                <div class="hdot" style="width:14px;height:14px;font-size:8px">4</div>
+                <div class="htip"><span class="tip-cat">Review Count</span>89,000+ reviews. Amazon Basics gets algorithmic boosts competitors don't. More visibility = more sales = more reviews.</div>
+              </span>
+              <span class="ann-revcount">89,432</span>
+            </div>
+            <div class="ann-price">$11.99</div>
+            <div class="ann-prime">✓ FREE delivery</div>
+            <button class="ann-btn">Add to cart</button>
+          </div>
+
+          <!-- CARD 2: Sponsored -->
+          <div class="ann-card">
+            <span class="hotspot tr" style="top:8px;left:8px">
+              <div class="hdot">5</div>
+              <div class="htip"><span class="tip-cat">Paid Placement</span>This seller paid ~$1.50 per click to appear here. That ad cost is typically baked into the price you pay.</div>
+            </span>
+            <div class="ann-cbadge sp">Sponsored</div>
+            <div class="ann-card-img">🥤</div>
+            <div class="ann-brand">ClearSip</div>
+            <span class="hotspot tl" style="position:absolute;top:130px;right:8px">
+              <div class="hdot">6</div>
+              <div class="htip"><span class="tip-cat">Unverified Claims</span>"Best Value!" was written by the seller. Amazon does not fact-check marketing claims in product titles.</div>
+            </span>
+            <div class="ann-title">ClearSip Pro 32oz — Best Value! Top Rated!</div>
+            <div><span class="ann-stars">★★★★☆</span> <span class="ann-revcount">712</span></div>
+            <div class="ann-price">$24.99</div>
+            <div class="ann-prime">✓ FREE delivery</div>
+            <button class="ann-btn">Add to cart</button>
+          </div>
+
+          <!-- CARD 3: Small Seller -->
+          <div class="ann-card">
+            <div class="ann-card-img">💧</div>
+            <div class="ann-brand">HydroFlow</div>
+            <div class="ann-title">HydroFlow 32oz BPA-Free Insulated — Small Business, Lifetime Guarantee</div>
+            <div><span class="ann-stars">★★★★★</span>
+              <span class="hotspot tl" style="display:inline-block;position:relative;margin-left:2px">
+                <div class="hdot" style="width:14px;height:14px;font-size:8px">7</div>
+                <div class="htip"><span class="tip-cat">Buried Quality</span>4.6 stars — higher than Amazon Basics — but placed last. No ad budget = no visibility. The algorithm rewards spend, not merit.</div>
+              </span>
+              <span class="ann-revcount">2,103</span>
+            </div>
+            <div class="ann-price">$19.99</div>
+            <div class="ann-prime">✓ FREE delivery</div>
+            <button class="ann-btn">Add to cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- LEGEND -->
+    <div class="legend reveal" style="transition-delay:0.3s">
+      <div class="leg-item"><div class="leg-num">2</div><div class="leg-text"><strong>Amazon's Choice</strong><span>Amazon issues this to Amazon. Not an independent endorsement.</span></div></div>
+      <div class="leg-item"><div class="leg-num">3</div><div class="leg-text"><strong>Platform + Competitor</strong><span>Amazon runs the marketplace and sells in it. No other seller can do both.</span></div></div>
+      <div class="leg-item"><div class="leg-num">5</div><div class="leg-text"><strong>Paid Placement</strong><span>Sponsored = bought, not earned. Ad cost often passed to the buyer.</span></div></div>
+      <div class="leg-item"><div class="leg-num">6</div><div class="leg-text"><strong>Unverified Claims</strong><span>"Best Value" is marketing. Amazon doesn't verify title claims.</span></div></div>
+      <div class="leg-item"><div class="leg-num">7</div><div class="leg-text"><strong>Buried Small Seller</strong><span>Higher rating, lower placement. Ad spend beats product quality.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="essay.html">Essay</a>
+    <a href="annotated.html">Annotated Page</a>
+    <a href="data.html">Data</a>
+    <a href="game.html">The Game</a>
+  </div>
+  <p><strong>Add to Cart</strong> — A research essay on Amazon's search results page.<br>
+  <span style="font-size:11px;margin-top:8px;display:block">Academic project. All brand names used for educational critique.</span></p>
+</footer>
+
+<!-- JavaScript -->
+<script src="js/main.js"></script>
+</body>
+</html>

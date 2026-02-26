@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interview — Add to Cart</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<!-- INTERVIEW SECTION -->
+<section class="interview-section" id="interview">
+  <div class="section">
+
+    <div class="interview-header reveal">
+      <div class="section-label">Primary Source</div>
+      <h2>Inside the Machine</h2>
+      <p class="interview-sub">An interview with a former Amazon employee and content creator with direct knowledge of how Amazon's internal systems operate. Identity withheld at the source's explicit request.</p>
+    </div>
+
+    <div class="doc-wrapper reveal" style="transition-delay:0.15s">
+
+      <div class="doc-topbar">
+        <div class="doc-topbar-left">
+          <span class="doc-stamp">TRANSCRIPT</span>
+          <span class="doc-stamp confidential">CONFIDENTIAL</span>
+        </div>
+        <div class="doc-topbar-right">
+          <span class="doc-meta-item">DATE: <span class="doc-val">██████████, 2025</span></span>
+          <span class="doc-meta-item">METHOD: <span class="doc-val">Video Call</span></span>
+          <span class="doc-meta-item">DURATION: <span class="doc-val">██ min</span></span>
+        </div>
+      </div>
+
+      <div class="doc-body">
+
+        <div class="doc-classification">
+          <div class="doc-class-line">— SOURCE IDENTITY PROTECTED BY REQUEST —</div>
+          <div class="doc-subject-block">
+            <div class="doc-subject-row"><span class="doc-field">SUBJECT:</span><span class="doc-redact large">████████████████████</span></div>
+            <div class="doc-subject-row"><span class="doc-field">AFFILIATION:</span><span>Former Amazon Employee · Content Creator · <span class="doc-redact">██████</span> subscribers</span></div>
+            <div class="doc-subject-row"><span class="doc-field">TENURE:</span><span class="doc-redact">████</span>&nbsp;years at Amazon&nbsp;(<span class="doc-redact">██████████</span>&nbsp;department)</div>
+            <div class="doc-subject-row"><span class="doc-field">INTERVIEWER:</span><span>Yashmit Bhaverisetti, WCWP 10B Researcher</span></div>
+          </div>
+        </div>
+
+        <div class="doc-divider"></div>
+
+        <div class="doc-context-note">
+          <span class="doc-note-label">Researcher's Note</span>
+          The following transcript has been lightly edited for clarity. The source agreed to speak on the condition of anonymity. Their identity is known to the researcher. All redactions were made at the source's request prior to publication.
+        </div>
+
+        <div class="doc-divider"></div>
+
+        <div class="transcript">
+
+          <div class="exchange reveal">
+            <div class="speaker interviewer">
+              <span class="speaker-tag">Interviewer</span>
+              <p>When did you first notice something was off about Amazon's search results?</p>
+            </div>
+            <div class="speaker source">
+              <span class="speaker-tag">Source &nbsp;<span class="redact-inline">████████████</span></span>
+              <p>Honestly I just noticed something strange one day. I searched "desktop microphone" and Amazon's own Basics microphone is the very first thing you see. It says "Featured from Amazon brands" right at the top. And this is all ahead of a microphone that has about ten times the number of reviews and a lower price than Amazon's.</p>
+            </div>
+          </div>
+
+          <div class="exchange reveal">
+            <div class="speaker interviewer">
+              <span class="speaker-tag">Interviewer</span>
+              <p>Did you actually test it? Like buy both and compare?</p>
+            </div>
+            <div class="speaker source">
+              <span class="speaker-tag">Source &nbsp;<span class="redact-inline">████████████</span></span>
+              <p>Yeah I bought both just to be sure. The $19.99 one is every bit as good. Except it also has a pop filter, a fully adjustable stand, and RGB lighting built in. And it doesn't even look cheap.</p>
+              <div class="doc-highlight">"The Amazon one costs more and gives you less."</div>
+            </div>
+          </div>
+
+          <div class="exchange reveal">
+            <div class="speaker interviewer">
+              <span class="speaker-tag">Interviewer</span>
+              <p>Is this just one category or is it a pattern?</p>
+            </div>
+            <div class="speaker source">
+              <span class="speaker-tag">Source &nbsp;<span class="redact-inline">████████████</span></span>
+              <p>It's a pattern. I'm not cherry picking here. Amazon Basics comes up first pretty consistently whether you're searching for printer paper, cotton buds, pens, pencils, even pants. Amazon is making all of it and putting it first every time.</p>
+            </div>
+          </div>
+
+          <div class="exchange reveal">
+            <div class="speaker interviewer">
+              <span class="speaker-tag">Interviewer</span>
+              <p>How does Amazon even know which products to get into?</p>
+            </div>
+            <div class="speaker source">
+              <span class="speaker-tag">Source &nbsp;<span class="redact-inline">████████████</span></span>
+              <p>They know immediately when a product type starts selling well. They know how often it gets returned, which version people like most, whether there's already a brand people are loyal to.</p>
+              <div class="doc-highlight">"Basically anytime there's a category that gets searched a lot but doesn't have strong brand loyalty, you will find Amazon there."</div>
+            </div>
+          </div>
+
+          <div class="exchange reveal">
+            <div class="speaker interviewer">
+              <span class="speaker-tag">Interviewer</span>
+              <p>Is it legal for them to use seller data that way?</p>
+            </div>
+            <div class="speaker source">
+              <span class="speaker-tag">Source &nbsp;<span class="redact-inline">████████████</span></span>
+              <p>They've already been threatened with serious fines for using seller data to decide what products to make and have agreed to stop. But according to more than 20 former Amazon employees, it was basically described as standard practice before that.</p>
+            </div>
+          </div>
+
+          <div class="exchange reveal">
+            <div class="speaker interviewer">
+              <span class="speaker-tag">Interviewer</span>
+              <p>Can you give me a specific example of them copying someone?</p>
+            </div>
+            <div class="speaker source">
+              <span class="speaker-tag">Source &nbsp;<span class="redact-inline">████████████</span></span>
+              <p>Yeah so in 2020 one of the bestselling everyday slings on Amazon was by a company called Peak Design. It was $100, clearly a premium product. Amazon just dropped their own version out of nowhere and it was almost identical. It was such an obvious copy that the founders of Peak Design made an entire video about it — how it looked the same but didn't have any of the actual features. Swapped the aluminum for plastic, no recycled materials, no lifetime warranty.</p>
+              <div class="doc-highlight">"Amazon even copied the name, called it the 'Amazon Basics Everyday Sling' — until they saw that video and quietly changed it to 'camera bag.'"</div>
+            </div>
+          </div>
+
+          <div class="exchange reveal">
+            <div class="speaker interviewer">
+              <span class="speaker-tag">Interviewer</span>
+              <p>What about the badges like "Amazon's Choice" and "Best Seller?" Are those actually meaningful?</p>
+            </div>
+            <div class="speaker source">
+              <span class="speaker-tag">Source &nbsp;<span class="redact-inline">████████████</span></span>
+              <p>So Amazon gives the badge to what they call a high quality, well priced, available product — which sounds fine until you realize they designed the criteria, and a lot of the time their own products are the ones winning their own awards. And even when a competitor gets the badge it still shows up below the sponsored posts, which show up below Amazon's own listing.</p>
+              <div class="doc-highlight">"Amazon is technically pointing you to the better product to keep regulators happy — but you won't actually see it unless you scroll down."</div>
+            </div>
+          </div>
+
+          <div class="exchange reveal">
+            <div class="speaker interviewer">
+              <span class="speaker-tag">Interviewer</span>
+              <p>Why would they even bother selling cheap stuff if it barely makes them money?</p>
+            </div>
+            <div class="speaker source">
+              <span class="speaker-tag">Source &nbsp;<span class="redact-inline">████████████</span></span>
+              <p>They don't need to make money on the products themselves. Bezos actually said this once — that they want to make money when people use their devices, not when they buy them. Amazon just wins by having people on Amazon. The more people there, the more Prime subscriptions, the more people get pulled into the whole ecosystem. Prime Video, Amazon Music, grocery delivery, all of it.</p>
+            </div>
+          </div>
+
+          <div class="exchange reveal">
+            <div class="speaker interviewer">
+              <span class="speaker-tag">Interviewer</span>
+              <p>So what's the actual play here?</p>
+            </div>
+            <div class="speaker source">
+              <span class="speaker-tag">Source &nbsp;<span class="redact-inline">████████████</span></span>
+              <p>The way I see it, Basics isn't really about product revenue. It's about putting other sellers in an impossible spot. They either have to offer something way better and basically make no profit, or they get into a bidding war paying for sponsored slots just to be visible.</p>
+              <div class="doc-highlight">"Either way Amazon gets paid. The fees from the sale, or the ad money, or both."</div>
+            </div>
+          </div>
+
+          <div class="exchange reveal">
+            <div class="speaker interviewer">
+              <span class="speaker-tag">Interviewer</span>
+              <p>So sellers basically have to pay for ads no matter what?</p>
+            </div>
+            <div class="speaker source">
+              <span class="speaker-tag">Source &nbsp;<span class="redact-inline">████████████</span></span>
+              <p>There was literally a guide I read for sellers that spelled it out. Sponsored ads and promoted listings are not an extra option — they are a requirement if you want to be seen. That's just the reality of selling on the platform now.</p>
+            </div>
+          </div>
+
+          <div class="exchange reveal">
+            <div class="speaker interviewer">
+              <span class="speaker-tag">Interviewer</span>
+              <p>I made an interactive game for my project where I show people fake Amazon search results and ask them to pick what they would buy. Then it reveals what is actually going on behind each product — like what the badge really means or if it is sponsored. Do you think something like that works for getting people to understand this, or is it too gimmicky?</p>
+            </div>
+            <div class="speaker source">
+              <span class="speaker-tag">Source &nbsp;<span class="redact-inline">████████████</span></span>
+              <p>Oh that's actually really smart — I think that's exactly the right way to do it. Honestly because the problem with this whole thing is that people don't believe it until they see themselves fall for it. Like you can tell someone the results are rigged and they go yeah ok whatever.</p>
+              <div class="doc-highlight">"But if they actually click the Amazon Basics one themselves and then you show them why that happened — that's different. That's them catching themselves in the moment."</div>
+            </div>
+          </div>
+
+          <div class="exchange reveal">
+            <div class="speaker interviewer">
+              <span class="speaker-tag">Interviewer</span>
+              <p>Last thing — what should regular shoppers do with all this?</p>
+            </div>
+            <div class="speaker source">
+              <span class="speaker-tag">Source &nbsp;<span class="redact-inline">████████████</span></span>
+              <p>Honestly just scroll a little further. There's a pretty good chance you'll find a better deal if you do.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="doc-divider"></div>
+
+        <div class="doc-footer-block">
+          <div class="doc-footer-row"><span class="doc-field">VERIFICATION:</span><span>Source identity verified by researcher. Documentation on file.</span></div>
+          <div class="doc-footer-row"><span class="doc-field">RECORDING:</span><span class="doc-redact">████████████████████████████</span></div>
+          <div class="doc-footer-row"><span class="doc-field">NOTES:</span><span>"Really great idea honestly." — Source, on the interactive game component.</span></div>
+        </div>
+
+      </div>
+
+      <div class="doc-watermark">CONFIDENTIAL</div>
+    </div>
+
+    <div class="interview-context reveal" style="transition-delay:0.3s">
+      <div class="ic-item">
+        <div class="ic-icon">🎥</div>
+        <div class="ic-text">
+          <strong>About the Source</strong>
+          <span>A former Amazon employee who now creates content about e-commerce, tech industry culture, and consumer behavior. Their channel covers topics Amazon would prefer stayed internal.</span>
+        </div>
+      </div>
+      <div class="ic-item">
+        <div class="ic-icon">🔒</div>
+        <div class="ic-text">
+          <strong>Why Anonymity</strong>
+          <span>The source cited concerns about professional relationships and potential legal exposure. Their willingness to speak at all — even anonymously — reflects the weight of what they witnessed.</span>
+        </div>
+      </div>
+      <div class="ic-item">
+        <div class="ic-icon">📋</div>
+        <div class="ic-text">
+          <strong>How It Was Conducted</strong>
+          <span>Conducted over video call in 2025. The source reviewed this excerpt for accuracy before publication. No compensation was provided.</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="essay.html">Essay</a>
+    <a href="annotated.html">Annotated Page</a>
+    <a href="data.html">Data</a>
+    <a href="game.html">The Game</a>
+  </div>
+  <p><strong>Add to Cart</strong> — A research essay on Amazon's search results page.<br>
+  <span style="font-size:11px;margin-top:8px;display:block">Academic project. All brand names used for educational critique.</span></p>
+</footer>
+
+<!-- JavaScript -->
+<script src="js/main.js"></script>
+</body>
+</html>
